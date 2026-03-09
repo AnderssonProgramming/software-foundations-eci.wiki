@@ -1,4 +1,3 @@
-<br>
 <hr>
 <div align="center">
   <p>🎓 <strong>Línea de Fundamentos de Software (IS-FUNDAMENTOS-LEARNING)</strong></p>
