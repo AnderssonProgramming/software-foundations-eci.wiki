@@ -18,16 +18,3 @@ En esta sección encontrarás el material de referencia oficial y herramientas r
 ## 🛠️ Herramientas de la Escuela
 * 📐 [**Astah Community/Student**](https://astah.net/): Para el modelado de diagramas de clase y entidad-relación (.asta).
 * 💻 [**Oracle JDK**](https://www.oracle.com/java/technologies/downloads/): Entorno de ejecución para nuestros proyectos Java.
-
----
-
-<br>
-<hr>
-<div align="center">
-  <p>📚 <strong>Repositorio de Recursos Adicionales</strong> | Monitoría IS-FUNDAMENTOS-LEARNING</p>
-  <h3>
-    <a href="Home">🏠 Volver al Inicio</a>
-  </h3>
-  <br>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Logo_de_la_Escuela_Colombiana_de_Ingenier%C3%ADa_-_Universidad.webp" alt="Logo Escuela" width="200">
-</div>
