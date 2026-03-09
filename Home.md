@@ -1,6 +1,6 @@
 # 🚀 IS-FUNDAMENTOS-LEARNING: Centro de Objetos de Aprendizaje
 
-Bienvenidos al repositorio central de la línea de **Fundamentos de Software**. Este espacio funciona como un **Objeto de Aprendizaje (OA)** integral, diseñado para ser autocontenido y autoformativo, apoyando el desarrollo técnico de los estudiantes de **DOPO (Desarrollo Orientado por Objetos)** y **MSYD (Modelos y Servicios de Datos)**.
+Bienvenidos al repositorio central de la línea de **Fundamentos de Software**. Este espacio funciona como un **Objeto de Aprendizaje (OA)** integral, diseñado para ser autocontenido y autoformativo, apoyando el desarrollo técnico de los estudiantes de **DOPO (Desarrollo Orientado por Objetos)** y **MYSD (Modelado y Soluciones de Datos)**.
 
 ---
 
@@ -14,28 +14,27 @@ Facilitar la apropiación de conceptos fundamentales de ingeniería mediante rec
 
 ## 🧩 Unidades de Aprendizaje Disponibles
 
-### 📦 Unidad 1: Control de Versiones (CVS)
+### 📦 [Unidad 1: Control de Versiones (CVS)](Unidad-CVS)
 *Enfoque: Integridad de código y colaboración efectiva.*
 * **S1: Teoría:** El Grafo Dirigido Acíclico, vértices (versiones) y arcos.
 * **S2: Buenas Prácticas:** Estándares de colaboración por pares.
 * **S3: Herramienta:** Implementación técnica con Git y gestión de remotos.
-* [Ir a la Unidad de CVS →](Unidad-CVS)
+* **Práctica Guiada:** Ejemplos reales para DOPO y MYSD.
 
-### 🧪 Unidad 2: Pruebas Unitarias (JUnit)
+### 🧪 [Unidad 2: Pruebas Unitarias (JUnit)](Unidad-Pruebas)
 *Enfoque: Calidad de software y diseño orientado a objetos.*
 * **R1: Conceptos:** Introducción a BDD y anatomía de una prueba de unidad.
 * **R2: Buenas Prácticas:** Metodología "Test First" y gestión de bugs.
 * **R3: Herramienta:** Uso de JUnit dentro del ecosistema BlueJ.
-* [Ir a la Unidad de Pruebas →](Unidad-Pruebas)
 
 ---
 
 ## 🛠️ Entorno Tecnológico
 Para garantizar la modularidad y replicabilidad, trabajamos con:
-* **Control de Versiones:** Git & GitHub.
-* **Desarrollo OO:** Java & BlueJ.
-* **Modelado:** Archivos .asta (Astah).
-* **Calidad:** JUnit Framework.
+* **Control de Versiones:** `Git` & `GitHub`
+* **Desarrollo OO:** `Java` & `BlueJ`
+* **Modelado:** Archivos `.asta` (Astah)
+* **Calidad:** `JUnit Framework`
 
 ---
 
@@ -46,4 +45,4 @@ Cada recurso en esta Wiki ha sido validado mediante:
 3. **Validación:** Retroalimentación de pilotos y revisión por pares docentes.
 
 > [!TIP]
-> **¿Eres estudiante nuevo?** Te recomendamos empezar por la **Unidad 1: CVS** para establecer las bases de colaboración de tu proyecto de curso.
+> **¿Eres estudiante nuevo?** Te recomendamos empezar por la **[Unidad 1: CVS](Unidad-CVS)** para establecer las bases de colaboración de tu proyecto de curso.
