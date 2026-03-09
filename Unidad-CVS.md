@@ -1,35 +1,42 @@
-
 # 📦 Unidad 1: Control de Versiones (CVS)
-> **Línea de Fundamentos de Software** | *IS-FUNDAMENTOS-LEARNING*
+
+> [!NOTE]
+> **Resultados de Aprendizaje:** Al finalizar esta unidad, comprenderás los conceptos de un CVS, aplicarás buenas prácticas de programación por pares y utilizarás Git de forma fluida en tus proyectos de **MYSD** y **DOPO**.
 
 ---
 
-## 🎨 1. El "Por Qué": Más que guardar archivos
-Un sistema de control de versiones (CVS) es tu "máquina del tiempo" y tu "puente de comunicación". Resolvemos problemas críticos en **DOPO** y **MSYD**:
-* 🚫 **Pérdida de historial:** Adiós a los archivos "proyecto_final_FINAL_v2.zip".
-* ⚔️ **Conflictos de colaboración:** Evitamos que borres el trabajo de tu compañero al guardar.
-* 🚀 **Líneas paralelas:** Experimenta sin miedo en ramas separadas.
+## 🧠 S1: Teoría (El corazón del CVS)
+
+### ¿Qué problema resuelve un sistema de control de versiones?
+Un CVS resuelve un conjunto de problemas fundamentales que aparecen cuando los archivos cambian con el tiempo, especialmente en proyectos que crecen o involucran a varias personas:
+
+* 💥 **Pérdida del historial:** Sin un registro estructurado, no se sabe qué cambió ni cuándo.
+* 🛑 **Sobrescritura de trabajo:** Los cambios de una persona pueden borrar accidentalmente los de otra.
+* ⏪ **Imposibilidad de deshacer errores:** No hay una forma segura de volver a un estado anterior estable.
+* 🌪️ **Desorden en la colaboración:** No existe una versión común y clara para coordinarse.
+* 🛤️ **Falta de líneas de trabajo paralelas:** No se pueden probar ideas sin afectar el trabajo estable.
+
+> **Definición Core:** El control de versiones es un conjunto de principios y métodos que permiten registrar, organizar y recuperar los cambios realizados sobre uno o varios archivos a lo largo del tiempo.
+
+### ¿Cuál es la estructura de control?
+La estructura de control es un **Grafo Dirigido Acíclico (DAG)**.
+* **Vértices (Versiones):** Son estados completos del proyecto. Una versión, una vez creada, nunca se modifica; solo se crean nuevas versiones a partir de ella.
+* **Arcos:** Indican que una versión surge de otra.
+* **El Tronco (`main` / `master`):** Es la rama principal que sirve como eje central del historial y como punto de referencia para el desarrollo estable del proyecto.
+* **Las Ramas (Branches):** Son líneas independientes de versiones que se separan del historial principal para permitir que el desarrollo de nuevas ideas evolucione en paralelo. Nacen de un vértice existente y pueden abandonarse o fundirse (merge).
+
+### Componentes de un CVS
+1. **Repositorio Local:** El espacio privado donde se crean y prueban versiones.
+2. **Repositorio Remoto:** El espacio compartido donde se consolidan y organizan.
 
 ---
 
-## 🧠 2. S1: La Teoría Detrás del Código
-### El Grafo Dirigido Acíclico (DAG) 🕸️
-No veas a Git como una lista de archivos, míralo como un **Grafo**:
-* **Vértices (Nodos):** Son **Versiones**. Estados completos e inmutables de tu proyecto.
-* **Arcos (Flechas):** Relaciones de parentesco. Una versión "nace" de otra.
+## 🛡️ S2: Buenas Prácticas (Desarrollo por pares)
 
+El éxito en **DOPO** y **MYSD** depende de cómo interactúas con tu equipo. Sigue estas reglas inquebrantables:
 
-
-> [!IMPORTANT]
-> **Inmutabilidad:** Una vez que creas una versión (commit), esta NUNCA se modifica. Si cambias algo, generas un nuevo vértice en el grafo.
-
----
-
-## ✅ 3. S2: Buenas Prácticas (El Estándar de Oro)
-Para que tu proyecto no colapse, sigue estas reglas de la línea:
-
-### 🛡️ El Filtro Maestro (`.gitignore`)
-Evita subir archivos de configuración del IDE o temporales. Crea un archivo `.gitignore` con este contenido:
+### 1. El archivo `.gitignore` es obligatorio
+Nunca subas archivos binarios, compilados o temporales del IDE. En la raíz de tu proyecto, tu `.gitignore` debe verse así:
 ```text
 *
 !*/
@@ -37,58 +44,73 @@ Evita subir archivos de configuración del IDE o temporales. Crea un archivo `.g
 !*.java
 !*.asta
 !*.sql
-
 ```
 
-### 🤝 Colaboración por Pares
-
-* **Ramas por Apellido:** `git checkout -b gomez`.
-* **Commits con Significado:** No uses "asdfg". Usa "feat: añade tabla Estudiante".
-
----
-
-## 💻 4. S3: Herramientas y Acción
-
-### El Triángulo de Git
-
-1. **Workspace:** Donde escribes código.
-2. **Repo Local:** Donde confirmas tus versiones.
-3. **Repo Remoto (GitHub):** Donde el mundo (y tu pareja de proyecto) ve tu trabajo.
-
----
-
-## 🎥 5. Práctica Guiada: ¡Dale al Play! 🎬
-
-Aprende con ejemplos reales de nuestras materias. He preparado estos tutoriales paso a paso:
-
-### ☕ Escenario DOPO (Programación)
-
-¿Cómo manejar conflictos en lógica de objetos y archivos `.java`?
-
-* **Video:** [[Control de Versiones en Java (DOPO)](https://youtu.be/turysdDQJRI)](https://youtu.be/turysdDQJRI)
-* **Enfoque:** Ramas, `git pull` y resolución de conflictos en `sistema.java`.
-
-### 🗄️ Escenario MYSD (Bases de Datos)
-
-Manejo de scripts SQL y diagramas de base de datos.
-
-* **Video:** [[Control de Versiones en SQL (MYSD)](https://youtu.be/t5W_g_uRRAE)](https://youtu.be/t5W_g_uRRAE)
-* **Enfoque:** Trabajo paralelo en `esquema.sql` y sincronización con GitHub.
-
----
-
-## 📚 6. Recursos para ser un Master
-
-* 🎮 **[[Learn Git Branching](https://learngitbranching.js.org/)](https://learngitbranching.js.org/)**: Aprende Git jugando con el grafo de forma visual.
-* 📖 **[[Documentación Git](https://git-scm.com/doc)](https://git-scm.com/doc)**: La biblia del control de versiones.
-
----
-
-> [!TIP]
-> **¿Dudas?** Recuerda que el comando `git status` es tu mejor amigo. Úsalo siempre para saber en qué parte del grafo estás parado.
-
----
-
-**[[← Volver al Inicio](https://www.google.com/search?q=Home)](https://www.google.com/search?q=Home)** | **[[Siguiente Unidad: Pruebas Unitarias →](https://www.google.com/search?q=Unidad-Pruebas)](https://www.google.com/search?q=Unidad-Pruebas)**
-
+### 2. Mensajes de Commit Significativos
+Un commit debe explicar qué hace y por qué.
+```diff
+- git commit -m "cambios"
+- git commit -m "terminé la clase"
++ git commit -m "feat: añade clase Vehiculo con métodos base"
++ git commit -m "fix: corrige error de sobrescritura en esquema.sql"
 ```
+
+### 3. Ramas por Desarrollador o Funcionalidad
+Nunca trabajes en `main` al mismo tiempo que tu compañero. Creen ramas con sus apellidos (ej. `rama-perez`, `rama-gomez`).
+
+---
+
+## 💻 S3: Herramienta (Git en acción)
+
+Git es el CVS más utilizado en el mundo. Aquí están las acciones básicas mapeadas a nuestro modelo teórico:
+
+### En un Repositorio Local
+
+| Acción | Comando Git | Descripción Teórica |
+|---|---|---|
+| Crear repo | `git init` | Establece el historial inicial del usuario. |
+| Crear versiones | `git commit` | Agrega nuevos vértices al repositorio. |
+| Crear ramas | `git branch <nombre>` | Abre líneas de desarrollo en el repositorio. |
+| Ubicar versión | `git checkout <rama>` | Se mueve entre ramas o vértices. |
+| Fusionar líneas | `git merge <rama>` | Combina historias paralelas. |
+
+### Interacción Remoto ↔ Local
+
+| Flujo | Acción | Comando Git | Descripción |
+|---|---|---|---|
+| Local a Remoto | Publicar | `git push` | Envía versiones y ramas al servidor. |
+| Remoto a Local | Clonar | `git clone` | Copia el repositorio remoto completo a tu máquina. |
+| Remoto a Local | Transmitir | `git pull` | Trae la evolución oficial del proyecto. (¡Paso clave antes de trabajar!) |
+
+---
+
+## 🎥 Práctica Guiada: Videos para DOPO y MYSD
+
+Para evidenciar el logro del objetivo, revisa estos tutoriales donde resolvemos problemas reales paso a paso.
+
+### ☕ Para DOPO (Desarrollo Orientado por Objetos)
+¿Cómo trabajar en el mismo archivo Java con un compañero sin borrar sus cambios? En este tutorial gestionamos el ciclo de vida de un proyecto colaborativo.
+
+* **Caso de estudio:** Conflicto en `sistema.java`.
+* **Conceptos aplicados:** Creación de ramas por apellido, simulación de conflicto y resolución (Merge).
+
+📺 **Ver el Video:** [Control de Versiones en Java: Git + GitHub](https://youtu.be/turysdDQJRI)
+
+### 🗄️ Para MYSD (Modelado y Soluciones de Datos)
+¿Cómo editar el mismo script SQL sin arruinar la base de datos de tu compañero?
+
+* **Caso de estudio:** Edición paralela de `esquema.sql`.
+* **Conceptos aplicados:** `git init`, `remote add`, el paso clave del `git pull` y resolución de conflictos.
+
+📺 **Ver el Video:** [Control de Versiones en SQL: Git + GitHub](https://youtu.be/t5W_g_uRRAE)
+
+---
+
+## 📚 Verificación y Recursos Adicionales
+
+> [!WARNING]
+> **Pregunta de Verificación:** Si tú y tu compañero modifican la misma línea de código en ramas distintas y ambos intentan fusionarla a `main`, ¿qué sucede y cómo se resuelve basándote en la teoría de grafos?
+
+**Enlaces de interés:**
+* 🌐 [Learn Git Branching (Interactivo)](https://learngitbranching.js.org/)
+* 📘 [Documentación oficial de Git](https://git-scm.com/doc)
